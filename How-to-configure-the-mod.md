@@ -27,6 +27,7 @@ General info:
     disabledEnchantmentsV2 = [  ]
     ```
     This is where you'll be adding entries.
+    Note the V2 in the name! The other list without the V2 does nothing.
 3. Add entries like this:
 
     `[ "minecraft:fortune", { table = false, loot = false, trade = true } ]`
