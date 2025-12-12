@@ -78,6 +78,7 @@
     maxLevels = [
         [ "minecraft:fortune", 1 ],
         [ "minecraft:efficiency", 3 ],
-        [ "minecraft:protection", 2 ]
+        [ "minecraft:protection", 5 ]
     ]
     ```
+    Note that you can also set a max level higher than the vanilla maximum.
