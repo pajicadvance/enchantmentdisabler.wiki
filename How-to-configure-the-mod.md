@@ -44,7 +44,7 @@
     ]
     ```
 
-## Limiting enchantment max levels
+## Modifying enchantment max levels
 
 ### Using the in-game configuration menu
 
