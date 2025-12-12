@@ -1,9 +1,10 @@
-## Disabling enchantments
+## General info
 
-General info:
-
+- It's recommended to edit the configuration using the in-game configuration menu to avoid syntax errors. Connecting to a server as an OP and editing this config will also sync the changes to the server so there is no need to manually edit the config located on the server.
 - You can find all of the enchantment IDs by typing `/enchant @p ` in the chat and the game will bring up suggestions which show all the IDs.
 - Disabling an enchantment after obtaining it on an item or enchanted book will NOT delete the enchantment from the item. You'll have to destroy the item manually.
+
+## Disabling enchantments
 
 ### Using the in-game configuration menu
 
